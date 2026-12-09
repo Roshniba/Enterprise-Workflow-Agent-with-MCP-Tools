@@ -2,10 +2,6 @@
 ### Smart Research & Business Intelligence Platform  
 
 
----
-
-## 🌐 Live Demo
-🔗 **Live Website:**  https://research-mcp-frontend-suit-alpha.vercel.app
 
 ---
 ## 📌 Overview
